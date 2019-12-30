@@ -7,3 +7,4 @@
   - 使い方
     - [サーバーの準備](https://github.com/noonworks/a-l2d/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E6%BA%96%E5%82%99)
     - [ダウンロードとデモの実行](https://github.com/noonworks/a-l2d/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%83%87%E3%83%A2%E3%81%AE%E5%AE%9F%E8%A1%8C)
+    - [モデルの差し替え](https://github.com/noonworks/a-l2d/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%B7%AE%E3%81%97%E6%9B%BF%E3%81%88)
